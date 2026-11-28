@@ -1,0 +1,1 @@
+# Needed for the AI layer: a read-only MCP server (in mcp 2.x use MCPServer, formerly FastMCP) with three tools (open exceptions, cash summary, bill status) that call your API and can never move money.

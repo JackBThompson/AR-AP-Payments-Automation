@@ -1,0 +1,1 @@
+{"_comment": "Needed so payments have somewhere to go in the sandbox: fake bank details per vendor name, including a default account and the 10002 (R02) and 10003 (R03) return-test accounts."}

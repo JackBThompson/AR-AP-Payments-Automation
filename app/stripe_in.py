@@ -1,0 +1,1 @@
+# Needed for accounts receivable (money in): create and send Stripe invoices with idempotency keys and QuickBooks IDs in metadata, verify Stripe webhooks, and handle invoice.paid, invoice.payment_failed and charge.dispute.created.

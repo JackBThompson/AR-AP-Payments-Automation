@@ -1,0 +1,1 @@
+# Needed to keep secrets and local data off GitHub: list .env, .venv/, __pycache__/, .pytest_cache/, the SQLite database and the QuickBooks token file.

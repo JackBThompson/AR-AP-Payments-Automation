@@ -1,0 +1,1 @@
+# Needed as the single place that touches the database: SQLite connection, init_db() from sql/schema.sql, report() for sql/reports.sql, duplicate-webhook check, exceptions, and save/get helpers for invoices, vendors, bills and payments.

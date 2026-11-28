@@ -1,0 +1,1 @@
+# Needed so anyone can install the dependencies in one command: list fastapi, uvicorn, stripe, modern-treasury, intuit-oauth, python-quickbooks, python-dotenv, httpx, mcp and pytest.

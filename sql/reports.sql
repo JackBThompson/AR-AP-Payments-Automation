@@ -1,0 +1,1 @@
+-- Needed for reconciliation and visibility: the two named queries (cash_summary and open_exceptions) behind GET /cash-summary, GET /exceptions and the AI assistant.

@@ -1,0 +1,1 @@
+-- Needed to define where all data lives: CREATE TABLE statements for invoices, vendors, bills, payments (one live payment per bill), webhook_log and exceptions, with all money stored as integer cents.

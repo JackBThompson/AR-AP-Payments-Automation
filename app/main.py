@@ -1,0 +1,1 @@
+# Needed as the entry point that ties every module together: the FastAPI app with QuickBooks connect routes, your own REST endpoints (sync, invoices, bills, submit, approve, cash summary, exceptions) and the /webhooks/stripe and /webhooks/mt routes.

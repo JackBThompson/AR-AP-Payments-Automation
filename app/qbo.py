@@ -1,0 +1,1 @@
+# Needed for the ERP side (QuickBooks is the system of record): OAuth connect/callback with token refresh, sync of open invoices, vendors and bills, and functions to book invoice payments and bill payments (or reverse one if returned).

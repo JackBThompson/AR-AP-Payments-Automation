@@ -1,0 +1,1 @@
+# Needed for project metadata and test settings: [project] name, version and Python version, plus [tool.pytest.ini_options] with pythonpath = ["."] so pytest finds the app package.
