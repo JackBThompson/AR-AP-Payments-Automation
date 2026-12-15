@@ -1,1 +1,30 @@
-{"_comment": "Needed so payments have somewhere to go in the sandbox: fake bank details per vendor name, including a default account and the 10002 (R02) and 10003 (R03) return-test accounts."}
+{
+  "_comment": [
+    "FAKE SANDBOX BANK DETAILS ONLY - never put real account numbers in this file or in git.",
+    "Why this file exists: QuickBooks vendors have no bank details, so payments need somewhere to go in the Modern Treasury sandbox.",
+    "scripts/setup_vendors.py reads it: a vendor whose QuickBooks display name matches a key under 'vendors' gets those details; every other vendor gets 'default'.",
+    "Return-test accounts: in the MT sandbox, ACH payments to account 10002 come back R02 (account closed) and 10003 come back R03 (no account). Confirm these in Modern Treasury's sandbox guide before a demo.",
+    "Edit the vendor names below to match vendors in YOUR QuickBooks sandbox company (GET /vendors lists them after a sync).",
+    "How to test: python scripts/setup_vendors.py --dry-run  (shows who gets which account, calls nothing)"
+  ],
+  "default": {
+    "routing_number": "021000021",
+    "account_number": "123456789",
+    "account_type": "checking",
+    "note": "normal vendor - ACH completes"
+  },
+  "vendors": {
+    "Robertson & Associates": {
+      "routing_number": "021000021",
+      "account_number": "10002",
+      "account_type": "checking",
+      "note": "return test - R02 account closed"
+    },
+    "Hicks Hardware": {
+      "routing_number": "021000021",
+      "account_number": "10003",
+      "account_type": "checking",
+      "note": "return test - R03 no account / unable to locate"
+    }
+  }
+}
