@@ -1,1 +1,20 @@
-# Needed for project metadata and test settings: [project] name, version and Python version, plus [tool.pytest.ini_options] with pythonpath = ["."] so pytest finds the app package.
+# =============================================================================
+# pyproject.toml
+# -----------------------------------------------------------------------------
+# Project metadata (name, version, Python version) and pytest settings.
+# pythonpath = ["."] lets pytest import the `app` package from the project root
+# without installing it. HOW TO TEST: run `pytest -q` from the project root.
+# =============================================================================
+
+[project]
+name = "ar-ap-payments-automation"
+version = "1.0.0"
+description = "AR/AP payments automation: Stripe (money in), Modern Treasury (money out), QuickBooks (system of record), read-only MCP AI assistant."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]

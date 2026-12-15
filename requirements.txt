@@ -1,1 +1,29 @@
-# Needed so anyone can install the dependencies in one command: list fastapi, uvicorn, stripe, modern-treasury, intuit-oauth, python-quickbooks, python-dotenv, httpx, mcp and pytest.
+# =============================================================================
+# requirements.txt
+# -----------------------------------------------------------------------------
+# Every dependency, installable in one command:
+#     pip install -r requirements.txt
+# Lower bounds are the versions this project was tested with (December 2026);
+# upper bounds stop a future major release from silently breaking the demo.
+# HOW TO TEST: after installing, `pytest -q` should report all tests passing.
+# =============================================================================
+
+# --- Web API ---------------------------------------------------------------
+fastapi>=0.167,<1.0          # REST API + auto-generated docs at /docs
+uvicorn[standard]>=0.54,<1.0 # ASGI server that runs FastAPI
+
+# --- Payment providers ------------------------------------------------------
+stripe>=17.1,<18             # money in: invoices, webhooks (InvoicePayment API)
+modern-treasury>=1.84,<2     # money out: counterparties, ACH/wire payment orders
+
+# --- ERP (QuickBooks Online) ------------------------------------------------
+intuit-oauth>=1.2.6,<2       # OAuth 2.0 connect + token refresh
+python-quickbooks>=0.9.12,<1 # Invoice / Bill / Payment / BillPayment objects
+
+# --- AI assistant -----------------------------------------------------------
+mcp>=2.3,<3                  # Model Context Protocol server (MCPServer, formerly FastMCP)
+httpx>=0.28,<1               # HTTP client used by the MCP server and FastAPI's TestClient
+
+# --- Configuration and testing ----------------------------------------------
+python-dotenv>=1.0,<2        # loads .env so no secret is hard-coded
+pytest>=8,<10                # test runner

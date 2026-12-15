@@ -1,1 +1,22 @@
-# Needed to keep secrets and local data off GitHub: list .env, .venv/, __pycache__/, .pytest_cache/, the SQLite database and the QuickBooks token file.
+# .gitignore - keeps secrets, local data and build junk out of git.
+# Most important line: .env (API keys). Never remove it.
+# HOW TO TEST: after creating .env, run `git status` -- .env must NOT appear in the list.
+
+# Secrets
+.env
+data/.qbo_tokens.json
+
+# Local database (recreated by scripts/reset_demo.py)
+data/*.db
+data/*.db-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
